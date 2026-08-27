@@ -1,0 +1,43 @@
+export const certifications = [
+  // Add your certifications here. Example:
+  {
+    id: 1,
+    title: "Supervised Machine Learning: Regression and Classification",
+    issuer: "Coursera — Stanford / DeepLearning.AI",
+    issueDate: "May 8, 2025",
+    credentialId: "",
+    credentialUrl: "https://www.coursera.org/account/accomplishments/verify/JAMAN33QLO4S",
+    image: "",
+    skills: ["Machine Learning", "Python", "Supervised Learning"],
+  },
+  {
+    id: 2,
+    title: "Unsupervised Learning, Recommenders, Reinforcement Learning",
+    issuer: "Coursera — Stanford / DeepLearning.AI",
+    issueDate: "June 6, 2025",
+    credentialId: "",
+    credentialUrl: "https://www.coursera.org/account/accomplishments/verify/U593G8400PVA",
+    image: "",
+    skills: ["Unsupervised Learning", "Recommender Systems", "Reinforcement Learning"],
+  },
+  {
+    id: 3,
+    title: "Advanced Learning Algorithms",
+    issuer: "Coursera — Stanford / DeepLearning.AI",
+    issueDate: "May 21, 2025",
+    credentialId: "",
+    credentialUrl: "https://www.coursera.org/account/accomplishments/verify/1U5CLEXT4OSO",
+    image: "",
+    skills: ["Advanced Learning Algorithms", "Deep Learning", "Neural Networks"],
+  },
+  {
+    id: 4,
+    title: "Applied Machine Learning in Python",
+    issuer: "Coursera — Michigan",
+    issueDate: "December 18, 2025",
+    credentialId: "",
+    credentialUrl: "https://www.coursera.org/account/accomplishments/verify/ZWGZQM6FZ8RE",
+    image: "",
+    skills: ["Machine Learning", "Advanced Python", "Data Analysis"],
+  },
+];

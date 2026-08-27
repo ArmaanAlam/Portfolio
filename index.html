@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Armaan — AI Engineer & Software Developer</title>
+  <meta name="description" content="Portfolio of Armaan — AI Engineer & Software Developer specializing in LLMs, RAG, Machine Learning, and scalable backend systems." />
+  <meta property="og:title" content="Armaan — AI Engineer & Software Developer" />
+  <meta property="og:description" content="Building intelligent systems that solve real problems. AI, LLMs, RAG, Machine Learning, Backend Systems." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👨‍💻</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar" aria-label="Main navigation">
+    <div class="navbar__inner">
+      <a href="#" class="navbar__logo">A<span>.</span></a>
+
+      <ul class="navbar__links" id="navbar-links">
+        <li><a href="#hero" class="navbar__link navbar__link--active">Home</a></li>
+        <li><a href="#about" class="navbar__link">About</a></li>
+        <li><a href="#skills" class="navbar__link">Skills</a></li>
+        <li><a href="#projects" class="navbar__link">Projects</a></li>
+        <li><a href="#education" class="navbar__link">Education</a></li>
+        <li><a href="#certifications" class="navbar__link">Certifications</a></li>
+        <li><a href="#experience" class="navbar__link">Experience</a></li>
+        <li><a href="#contact" class="navbar__link">Contact</a></li>
+      </ul>
+
+      <div class="navbar__actions" id="navbar-actions">
+        <a href="https://github.com/ArmaanAlam" target="_blank" rel="noopener" class="navbar__social-link" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/armaan-alam/" target="_blank" rel="noopener" class="navbar__social-link" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+        </a>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark theme" title="Toggle theme">
+          <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+        </button>
+      </div>
+
+      <button class="navbar__hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="navbar__mobile" id="mobile-menu">
+    <a href="#hero" onclick="closeMobileMenu()">Home</a>
+    <a href="#about" onclick="closeMobileMenu()">About</a>
+    <a href="#skills" onclick="closeMobileMenu()">Skills</a>
+    <a href="#projects" onclick="closeMobileMenu()">Projects</a>
+    <a href="#education" onclick="closeMobileMenu()">Education</a>
+    <a href="#certifications" onclick="closeMobileMenu()">Certifications</a>
+    <a href="#experience" onclick="closeMobileMenu()">Experience</a>
+    <a href="#contact" onclick="closeMobileMenu()">Contact</a>
+  </div>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero section" id="hero">
+    <div class="hero__bg">
+      <div class="hero__gradient-1"></div>
+      <div class="hero__gradient-2"></div>
+      <div class="hero__grid"></div>
+    </div>
+    <div class="container hero__content">
+      <div class="hero__text">
+        <div class="hero__eyebrow">AI Engineer &nbsp;•&nbsp; Software Developer</div>
+        <h1 class="hero__title">
+          Building Intelligent Systems<br />
+          That <span>Solve Real Problems.</span>
+        </h1>
+        <p class="hero__description">
+          I turn curiosity into creation—exploring ideas, solving meaningful problems, and building experiences designed to make a difference.
+        </p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">
+            View My Work
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </a>
+          <a href="#" class="btn btn--secondary" id="resume-download-hero" download>
+            Download Resume
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          </a>
+        </div>
+        <div class="hero__availability">
+          <span class="hero__availability-dot"></span>
+          Open to Opportunities
+        </div>
+      </div>
+      <div class="hero__visual">
+        <div class="terminal" id="hero-terminal">
+          <div class="terminal__titlebar">
+            <div class="terminal__dots">
+              <span class="terminal__dot terminal__dot--red"></span>
+              <span class="terminal__dot terminal__dot--yellow"></span>
+              <span class="terminal__dot terminal__dot--green"></span>
+            </div>
+            <div class="terminal__title"></div>
+            <div class="terminal__dots" style="visibility:hidden">
+              <span class="terminal__dot"></span>
+              <span class="terminal__dot"></span>
+              <span class="terminal__dot"></span>
+            </div>
+          </div>
+          <div class="terminal__body">
+            <div class="terminal__line">
+              <span class="terminal__prompt">→</span>
+              <span class="terminal__path">~</span>
+              <span class="terminal__cmd" id="terminal-cmd"></span><span class="terminal__cursor" id="terminal-cursor">_</span>
+            </div>
+            <div class="terminal__output" id="terminal-output"></div>
+            <div class="terminal__line terminal__line--final" id="terminal-final" style="display:none">
+              <span class="terminal__prompt">→</span>
+              <span class="terminal__path">~</span>
+              <span class="terminal__cursor terminal__cursor--blink">_</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="section" id="about">
+    <div class="container reveal">
+      <div class="section-heading">
+        <div class="section-heading__label">About</div>
+        <h2 class="section-heading__title">Engineering with curiosity.<br />Building with purpose.</h2>
+      </div>
+      <div class="about__content">
+        <div class="about__text">
+         <p>
+  My journey into technology started with a simple curiosity — I was always interested in understanding what happens <strong>behind the screen</strong>. Whether it was a game making decisions, an application responding to an action, or a system producing an intelligent result, I wanted to know what was happening underneath.
+</p>
+
+<p>
+  That curiosity gradually turned into a passion for <strong>programming, problem-solving, and Artificial Intelligence</strong>. Instead of only learning how to use existing tools, I started asking deeper questions: <em>How does this actually work? Can I build it myself?</em> That mindset pushed me to explore everything from <strong>Data Structures & Algorithms and core computer science</strong> to Machine Learning, LLMs, and backend engineering.
+</p>
+
+<p>
+  Today, I learn primarily by <strong>building</strong>. I've implemented a Transformer from scratch to understand the foundations of modern AI, built RAG systems to explore how LLMs can work with external knowledge, and developed AI applications that turn these concepts into practical tools.
+</p>
+
+<p>
+  I don't see these projects as finished destinations. Each one represents a question I wanted to answer, a problem I wanted to understand, or an idea I wanted to bring to life. I'm still exploring, still experimenting, and still building — with the goal of becoming an engineer who doesn't just <strong>use technology, but truly understands and creates it</strong>.
+</p>
+        </div>
+      </div>
+      
+      <div class="about__journey-wrapper">
+        <div class="about__journey-title">Technical Journey</div>
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee__content marquee__content--journey">
+            <div class="journey-step"><span class="journey-step__number">01</span><span class="journey-step__label">Curiosity & Exploration</span></div>
+<div class="journey-step"><span class="journey-step__number">02</span><span class="journey-step__label">Programming</span></div>
+<div class="journey-step"><span class="journey-step__number">03</span><span class="journey-step__label">Data Structures and Algorithms</span></div>
+<div class="journey-step"><span class="journey-step__number">04</span><span class="journey-step__label">Machine Learning</span></div>
+<div class="journey-step"><span class="journey-step__number">05</span><span class="journey-step__label">Deep Learning</span></div>
+<div class="journey-step"><span class="journey-step__number">06</span><span class="journey-step__label">Transformer Architecture</span></div>
+<div class="journey-step"><span class="journey-step__number">07</span><span class="journey-step__label">Large Language Models</span></div>
+<div class="journey-step"><span class="journey-step__number">08</span><span class="journey-step__label">Retrieval-Augmented Generation</span></div>
+<div class="journey-step"><span class="journey-step__number">09</span><span class="journey-step__label">System Design</span></div>
+<div class="journey-step"><span class="journey-step__number">10</span><span class="journey-step__label">Backend Engineering</span></div>
+<div class="journey-step"><span class="journey-step__number">11</span><span class="journey-step__label">Artificial Intelligence Engineering</span></div>
+<div class="journey-step"><span class="journey-step__number">12</span><span class="journey-step__label">Building Intelligent Products</span></div>
+            
+            <div class="journey-step"><span class="journey-step__number">01</span><span class="journey-step__label">Curiosity & Exploration</span></div>
+<div class="journey-step"><span class="journey-step__number">02</span><span class="journey-step__label">Programming</span></div>
+<div class="journey-step"><span class="journey-step__number">03</span><span class="journey-step__label">Data Structures and Algorithms</span></div>
+<div class="journey-step"><span class="journey-step__number">04</span><span class="journey-step__label">Machine Learning</span></div>
+<div class="journey-step"><span class="journey-step__number">05</span><span class="journey-step__label">Deep Learning</span></div>
+<div class="journey-step"><span class="journey-step__number">06</span><span class="journey-step__label">Transformer Architecture</span></div>
+<div class="journey-step"><span class="journey-step__number">07</span><span class="journey-step__label">Large Language Models</span></div>
+<div class="journey-step"><span class="journey-step__number">08</span><span class="journey-step__label">Retrieval-Augmented Generation</span></div>
+<div class="journey-step"><span class="journey-step__number">09</span><span class="journey-step__label">System Design</span></div>
+<div class="journey-step"><span class="journey-step__number">10</span><span class="journey-step__label">Backend Engineering</span></div>
+<div class="journey-step"><span class="journey-step__number">11</span><span class="journey-step__label">Artificial Intelligence Engineering</span></div>
+<div class="journey-step"><span class="journey-step__number">12</span><span class="journey-step__label">Building Intelligent Products</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS ========== -->
+  <section class="section" id="skills">
+    <div class="container reveal">
+      <div class="section-heading">
+        <div class="section-heading__label">Skills</div>
+        <h2 class="section-heading__title">Technologies & Tools</h2>
+      </div>
+      <div class="marquee" id="skills-marquee">
+        <div class="marquee__content" id="skills-track"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS ========== -->
+  <section class="section" id="projects">
+    <div class="container reveal">
+      <div class="section-heading">
+        <div class="section-heading__label">Projects</div>
+        <h2 class="section-heading__title">Things I've Built</h2>
+      </div>
+      <div class="marquee" id="projects-marquee">
+        <div class="marquee__content" id="projects-track"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EDUCATION ========== -->
+  <section class="section" id="education">
+    <div class="container reveal">
+      <div class="section-heading">
+        <div class="section-heading__label">Education</div>
+        <h2 class="section-heading__title">Education</h2>
+      </div>
+      <div class="hscroller">
+        <div class="hscroller__track" id="education-track" role="region" aria-label="Education carousel"></div>
+        <div class="hscroller__controls">
+          <button class="hscroller__btn" id="education-prev" aria-label="Previous education">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+          <button class="hscroller__btn" id="education-next" aria-label="Next education">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CERTIFICATIONS ========== -->
+  <section class="section" id="certifications">
+    <div class="container reveal">
+      <div class="section-heading">
+        <div class="section-heading__label">Certifications</div>
+        <h2 class="section-heading__title">Certifications & Learning</h2>
+      </div>
+      <div class="hscroller">
+        <div class="hscroller__track" id="certifications-track" role="region" aria-label="Certifications carousel"></div>
+        <div class="hscroller__controls">
+          <button class="hscroller__btn" id="certifications-prev" aria-label="Previous certification">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+          <button class="hscroller__btn" id="certifications-next" aria-label="Next certification">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCE ========== -->
+  <section class="section" id="experience">
+    <div class="container reveal">
+      <div class="section-heading">
+        <div class="section-heading__label">Experience</div>
+        <h2 class="section-heading__title">Journey & Experience</h2>
+      </div>
+      <div class="hscroller">
+        <div class="hscroller__track" id="experience-track" role="region" aria-label="Experience carousel"></div>
+        <div class="hscroller__controls">
+          <button class="hscroller__btn" id="experience-prev" aria-label="Previous experience">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+          <button class="hscroller__btn" id="experience-next" aria-label="Next experience">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PHILOSOPHY ========== -->
+  <section class="section" id="philosophy">
+    <div class="container reveal">
+      <div class="section-heading">
+        <div class="section-heading__label">Philosophy</div>
+        <h2 class="section-heading__title">How I Think</h2>
+      </div>
+      <div class="philosophy__grid">
+        <div class="philosophy__item">
+          <div class="philosophy__number">01</div>
+          <h3 class="philosophy__title">Understand Before Implementing</h3>
+          <p class="philosophy__quote">"I don't want to only use abstractions. I want to understand what happens underneath."</p>
+        </div>
+        <div class="philosophy__item">
+          <div class="philosophy__number">02</div>
+          <h3 class="philosophy__title">Build, Break, Learn</h3>
+          <p class="philosophy__quote">"Projects are my way of turning concepts into understanding."</p>
+        </div>
+        <div class="philosophy__item">
+          <div class="philosophy__number">03</div>
+          <h3 class="philosophy__title">Keep It Simple</h3>
+          <p class="philosophy__quote">"Good engineering is not about adding complexity. It's about solving the right problem."</p>
+        </div>
+        <div class="philosophy__item">
+          <div class="philosophy__number">04</div>
+          <h3 class="philosophy__title">Stay Curious</h3>
+          <p class="philosophy__quote">"AI moves quickly. Continuous learning is part of the job."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RESUME CTA ========== -->
+  <section class="section" id="resume">
+    <div class="container reveal">
+      <div class="resume-cta">
+        <h2 class="resume-cta__title">Want the complete picture?</h2>
+        <p class="resume-cta__desc">Explore my experience, technical skills, projects, education, and background.</p>
+        <div class="resume-cta__actions">
+          <a href="#" class="btn btn--primary" id="resume-view" target="_blank">
+            View Resume
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+          </a>
+          <a href="#" class="btn btn--primary" id="resume-download" download>
+            Download PDF
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          </a>
+        </div>
+        
+        <div class="resume-cta__socials" style="display: flex; gap: 15px; justify-content: center; margin-top: 25px; flex-wrap: wrap;">
+          <a href="https://www.linkedin.com/in/armaan-alam/" target="_blank" rel="noopener" class="btn btn--primary" style="padding: 10px 20px;">LinkedIn</a>
+          <a href="https://github.com/ArmaanAlam" target="_blank" rel="noopener" class="btn btn--primary" style="padding: 10px 20px;">GitHub</a>
+          <a href="https://leetcode.com/u/alamarmaan/" target="_blank" rel="noopener" class="btn btn--primary" style="padding: 10px 20px;">LeetCode</a>
+          <a href="https://codeforces.com/profile/armaanalam" target="_blank" rel="noopener" class="btn btn--primary" style="padding: 10px 20px;">Codeforces</a>
+          <a href="https://www.geeksforgeeks.org/profile/armaanalam" target="_blank" rel="noopener" class="btn btn--primary" style="padding: 10px 20px;">GFG</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="section" id="contact">
+    <div class="container reveal">
+      <div class="section-heading">
+        <div class="section-heading__label">Contact</div>
+        <h2 class="section-heading__title">Let's build something interesting.</h2>
+        <p class="section-heading__subtitle">Have a project, opportunity, or idea? I'd love to hear about it.</p>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__info" id="contact-info">
+          <!-- Populated by JS -->
+        </div>
+        <form class="contact__form" id="contact-form" action="https://formsubmit.co/armaan.n.alam@gmail.com" method="POST" novalidate>
+          <input type="hidden" name="_subject" value="New message from Portfolio!">
+          <div class="form-group">
+            <label for="contact-name">Name</label>
+            <input type="text" id="contact-name" name="name" placeholder="Your name" required />
+            <span class="form-error" id="error-name">Please enter your name.</span>
+          </div>
+          <div class="form-group">
+            <label for="contact-email">Email</label>
+            <input type="email" id="contact-email" name="email" placeholder="armaan.n.alam@example.com" required />
+            <span class="form-error" id="error-email">Please enter a valid email address.</span>
+          </div>
+          <div class="form-group">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" placeholder="Tell me about your project or idea..." required></textarea>
+            <span class="form-error" id="error-message">Please enter your message.</span>
+          </div>
+          <div id="form-status" class="form-status"></div>
+          <button type="submit" class="btn btn--primary" id="contact-submit">
+            Send Message
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__title">AI Engineer • Software Developer</div>
+      <ul class="footer__links">
+        <li><a href="#hero" class="footer__link">Home</a></li>
+        <li><a href="#about" class="footer__link">About</a></li>
+        <li><a href="#skills" class="footer__link">Skills</a></li>
+        <li><a href="#projects" class="footer__link">Projects</a></li>
+        <li><a href="#education" class="footer__link">Education</a></li>
+        <li><a href="#certifications" class="footer__link">Certifications</a></li>
+        <li><a href="#experience" class="footer__link">Experience</a></li>
+        <li><a href="#contact" class="footer__link">Contact</a></li>
+      </ul>
+      <div class="footer__socials" id="footer-socials"></div>
+      <p class="footer__copyright">&copy; <span id="year"></span> Armaan. All rights reserved.</p>
+      <p class="footer__tagline">Built with curiosity and code.</p>
+    </div>
+  </footer>
+
+  <!-- ========== PROJECT MODAL ========== -->
+  <div class="modal-overlay" id="project-modal-overlay" role="dialog" aria-modal="true" aria-label="Project details">
+    <div class="modal" id="project-modal">
+      <button class="modal__close" id="modal-close" aria-label="Close modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+      </button>
+      <div class="modal__content" id="modal-content">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="app.js?v=4"></script>
+</body>
+</html>

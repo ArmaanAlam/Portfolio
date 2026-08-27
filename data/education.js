@@ -1,0 +1,62 @@
+export const education = [
+  {
+    id: 1,
+    degree: "Secondary Education",
+    field: "10th Grade",
+    institution: "National Sarvodaya High School",
+    location: "Chembur, Mumbai, India",
+    startDate: "2011",
+    endDate: "2021",
+    grade: "88.2%",
+    description:
+      " Completed Secondary Education with a strong foundation in Science and Mathematics, preparing for higher studies in Computer Science.",
+    coursework: [
+      "English",
+      "Hindi",
+      "Marathi",
+      "Science",
+      "Mathematics",
+      "Social Studies",
+    ],
+  },
+  {
+    id: 2,
+    degree: "Higher Secondary Education",
+    field: "Science",
+    institution: "Vidya Niketan Junior College",
+    location: "Ghatkopar, Mumbai, India",
+    startDate: "2021",
+    endDate: "2023",
+    grade: "76.5%",
+    description:
+    "Completed Higher Secondary Education with a focus on Science subjects, including Physics, Chemistry, and Mathematics.",
+    coursework: [
+      "Physics",
+      "Chemistry",
+      "Mathematics",
+      "Electronics",
+      "English",
+    ],
+  },
+  {
+    id: 3,
+    degree: "Bachelor of Technology",
+    field: "Computer Science and Engineering Specialization in Artificial Intelligence and Machine Learning",
+    institution: "Vellore Institute of Technology",
+    location: "Bhopal, Madhya Pradesh, India",
+    startDate: "2023",
+    endDate: "2027",
+    grade: "8.79 CGPA",
+    description:
+      "Focused on Computer Science fundamentals, Artificial Intelligence, and Software Engineering.",
+    coursework: [
+      "Data Structures & Algorithms",
+      "Object-Oriented Programming",
+      "Machine Learning",
+      "Generative AI",
+      "Sofftware Engineering",
+      "Database Management Systems",
+      "Operating Systems",
+    ],
+  },
+];
