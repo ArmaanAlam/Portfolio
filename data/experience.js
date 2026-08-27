@@ -4,7 +4,7 @@ export const experience = [
     type: "project",
     role: "AI Engineer and Software Developer",
     organization: "Personal Projects",
-    startDate: "2026 - Present",
+    startDate: "2026",
     endDate: "Present",
     description:
       "Building AI-powered applications including LLM-based interview platforms, RAG pipelines, and deep learning systems. Focused on practical implementations of cutting-edge AI research.",
