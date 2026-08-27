@@ -54,7 +54,7 @@ export const education = [
       "Object-Oriented Programming",
       "Machine Learning",
       "Generative AI",
-      "Sofftware Engineering",
+      "Software Engineering",
       "Database Management Systems",
       "Operating Systems",
     ],
